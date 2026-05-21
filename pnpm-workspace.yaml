@@ -1,0 +1,9 @@
+peerDependencyRules:
+  ignoreMissing:
+    - eslint-plugin-react
+    - eslint-plugin-import
+  allowedVersions:
+    next-auth: "16"
+allowBuilds:
+  bcrypt: true
+  sharp: true
